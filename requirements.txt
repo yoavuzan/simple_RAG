@@ -1,0 +1,6 @@
+chromadb
+requests
+sentence-transformers
+rich
+pypdf
+langchain-text-splitters

@@ -1,0 +1,41 @@
+%PDF-1.1
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /MediaBox [0 0 612 792] /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2722 >>
+stream
+BT /F1 18 Tf 50 750 Td (LangChain - Deep Dive Part 1) Tj
+0 -30 Td /F1 12 Tf (LangChain is a framework for developing applications powered by LLMs.) Tj 0 -15 Td (It provides a standard interface for chains, allowing for modularity.) Tj 0 -15 Td (Components include Prompt Templates, LLMs, and Output Parsers.) Tj 0 -15 Td (Prompt Templates help manage complex instructions for models.) Tj 0 -15 Td (Output Parsers transform raw text into structured data \(JSON, etc\).) Tj 0 -15 Td (Memory allows applications to maintain state across multiple turns.) Tj 0 -15 Td (This is essential for building chatbots that remember previous context.) Tj 0 -15 Td (LangChain supports many vector stores for retrieval-augmented generation.) Tj 0 -15 Td (LangChain is a framework for developing applications powered by LLMs.) Tj 0 -15 Td (It provides a standard interface for chains, allowing for modularity.) Tj 0 -15 Td (Components include Prompt Templates, LLMs, and Output Parsers.) Tj 0 -15 Td (Prompt Templates help manage complex instructions for models.) Tj 0 -15 Td (Output Parsers transform raw text into structured data \(JSON, etc\).) Tj 0 -15 Td (Memory allows applications to maintain state across multiple turns.) Tj 0 -15 Td (This is essential for building chatbots that remember previous context.) Tj 0 -15 Td (LangChain supports many vector stores for retrieval-augmented generation.) Tj 0 -15 Td (LangChain is a framework for developing applications powered by LLMs.) Tj 0 -15 Td (It provides a standard interface for chains, allowing for modularity.) Tj 0 -15 Td (Components include Prompt Templates, LLMs, and Output Parsers.) Tj 0 -15 Td (Prompt Templates help manage complex instructions for models.) Tj 0 -15 Td (Output Parsers transform raw text into structured data \(JSON, etc\).) Tj 0 -15 Td (Memory allows applications to maintain state across multiple turns.) Tj 0 -15 Td (This is essential for building chatbots that remember previous context.) Tj 0 -15 Td (LangChain supports many vector stores for retrieval-augmented generation.) Tj 0 -15 Td (LangChain is a framework for developing applications powered by LLMs.) Tj 0 -15 Td (It provides a standard interface for chains, allowing for modularity.) Tj 0 -15 Td (Components include Prompt Templates, LLMs, and Output Parsers.) Tj 0 -15 Td (Prompt Templates help manage complex instructions for models.) Tj 0 -15 Td (Output Parsers transform raw text into structured data \(JSON, etc\).) Tj 0 -15 Td (Memory allows applications to maintain state across multiple turns.) Tj 0 -15 Td (This is essential for building chatbots that remember previous context.) Tj 0 -15 Td (LangChain supports many vector stores for retrieval-augmented generation.) Tj 0 -15 Td ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /MediaBox [0 0 612 792] /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2823 >>
+stream
+BT /F1 18 Tf 50 750 Td (LangChain - Deep Dive Part 2) Tj
+0 -30 Td /F1 12 Tf (Agents are a core concept in LangChain that use an LLM as a brain.) Tj 0 -15 Td (Agents decide which actions to take and in what order to take them.) Tj 0 -15 Td (Tools can be anything from a Google Search to a Python REPL.) Tj 0 -15 Td (The Framework supports tracing and debugging via LangSmith.) Tj 0 -15 Td (Deployment is simplified with LangServe, turning chains into APIs.) Tj 0 -15 Td (LangGraph allows for more complex, cyclical agentic workflows.) Tj 0 -15 Td (It is currently the industry standard for LLM application logic.) Tj 0 -15 Td (Agents are a core concept in LangChain that use an LLM as a brain.) Tj 0 -15 Td (Agents decide which actions to take and in what order to take them.) Tj 0 -15 Td (Tools can be anything from a Google Search to a Python REPL.) Tj 0 -15 Td (The Framework supports tracing and debugging via LangSmith.) Tj 0 -15 Td (Deployment is simplified with LangServe, turning chains into APIs.) Tj 0 -15 Td (LangGraph allows for more complex, cyclical agentic workflows.) Tj 0 -15 Td (It is currently the industry standard for LLM application logic.) Tj 0 -15 Td (Agents are a core concept in LangChain that use an LLM as a brain.) Tj 0 -15 Td (Agents decide which actions to take and in what order to take them.) Tj 0 -15 Td (Tools can be anything from a Google Search to a Python REPL.) Tj 0 -15 Td (The Framework supports tracing and debugging via LangSmith.) Tj 0 -15 Td (Deployment is simplified with LangServe, turning chains into APIs.) Tj 0 -15 Td (LangGraph allows for more complex, cyclical agentic workflows.) Tj 0 -15 Td (It is currently the industry standard for LLM application logic.) Tj 0 -15 Td (Agents are a core concept in LangChain that use an LLM as a brain.) Tj 0 -15 Td (Agents decide which actions to take and in what order to take them.) Tj 0 -15 Td (Tools can be anything from a Google Search to a Python REPL.) Tj 0 -15 Td (The Framework supports tracing and debugging via LangSmith.) Tj 0 -15 Td (Deployment is simplified with LangServe, turning chains into APIs.) Tj 0 -15 Td (LangGraph allows for more complex, cyclical agentic workflows.) Tj 0 -15 Td (It is currently the industry standard for LLM application logic.) Tj 0 -15 Td (Agents are a core concept in LangChain that use an LLM as a brain.) Tj 0 -15 Td (Agents decide which actions to take and in what order to take them.) Tj 0 -15 Td (Tools can be anything from a Google Search to a Python REPL.) Tj 0 -15 Td (The Framework supports tracing and debugging via LangSmith.) Tj 0 -15 Td (Deployment is simplified with LangServe, turning chains into APIs.) Tj 0 -15 Td (LangGraph allows for more complex, cyclical agentic workflows.) Tj 0 -15 Td (It is currently the industry standard for LLM application logic.) Tj 0 -15 Td ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f
+0000000009 00000 n
+0000000058 00000 n
+0000000121 00000 n
+0000000296 00000 n
+0000003070 00000 n
+0000003245 00000 n
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6120
+%%EOF

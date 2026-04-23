@@ -1,0 +1,41 @@
+%PDF-1.1
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /MediaBox [0 0 612 792] /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2599 >>
+stream
+BT /F1 18 Tf 50 750 Td (Python - Deep Dive Part 1) Tj
+0 -30 Td /F1 12 Tf (Python is an interpreted, high-level, general-purpose language.) Tj 0 -15 Td (Created by Guido van Rossum and first released in 1991.) Tj 0 -15 Td (The design philosophy emphasizes code readability and simplicity.) Tj 0 -15 Td (Significant use of indentation for block delimiting is a key feature.) Tj 0 -15 Td (Python features a dynamic type system and automatic memory management.) Tj 0 -15 Td (It supports multiple programming paradigms, including OOP.) Tj 0 -15 Td (The 'Batteries Included' philosophy refers to its large library.) Tj 0 -15 Td (Python 3.0, released in 2008, was a major revision of the language.) Tj 0 -15 Td (Python is an interpreted, high-level, general-purpose language.) Tj 0 -15 Td (Created by Guido van Rossum and first released in 1991.) Tj 0 -15 Td (The design philosophy emphasizes code readability and simplicity.) Tj 0 -15 Td (Significant use of indentation for block delimiting is a key feature.) Tj 0 -15 Td (Python features a dynamic type system and automatic memory management.) Tj 0 -15 Td (It supports multiple programming paradigms, including OOP.) Tj 0 -15 Td (The 'Batteries Included' philosophy refers to its large library.) Tj 0 -15 Td (Python 3.0, released in 2008, was a major revision of the language.) Tj 0 -15 Td (Python is an interpreted, high-level, general-purpose language.) Tj 0 -15 Td (Created by Guido van Rossum and first released in 1991.) Tj 0 -15 Td (The design philosophy emphasizes code readability and simplicity.) Tj 0 -15 Td (Significant use of indentation for block delimiting is a key feature.) Tj 0 -15 Td (Python features a dynamic type system and automatic memory management.) Tj 0 -15 Td (It supports multiple programming paradigms, including OOP.) Tj 0 -15 Td (The 'Batteries Included' philosophy refers to its large library.) Tj 0 -15 Td (Python 3.0, released in 2008, was a major revision of the language.) Tj 0 -15 Td (Python is an interpreted, high-level, general-purpose language.) Tj 0 -15 Td (Created by Guido van Rossum and first released in 1991.) Tj 0 -15 Td (The design philosophy emphasizes code readability and simplicity.) Tj 0 -15 Td (Significant use of indentation for block delimiting is a key feature.) Tj 0 -15 Td (Python features a dynamic type system and automatic memory management.) Tj 0 -15 Td (It supports multiple programming paradigms, including OOP.) Tj 0 -15 Td (The 'Batteries Included' philosophy refers to its large library.) Tj 0 -15 Td (Python 3.0, released in 2008, was a major revision of the language.) Tj 0 -15 Td ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> /MediaBox [0 0 612 792] /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2830 >>
+stream
+BT /F1 18 Tf 50 750 Td (Python - Deep Dive Part 2) Tj
+0 -30 Td /F1 12 Tf (Python is the dominant language in Data Science and AI.) Tj 0 -15 Td (Libraries like NumPy and Pandas are essential for data analysis.) Tj 0 -15 Td (Scikit-learn, TensorFlow, and PyTorch power machine learning.) Tj 0 -15 Td (Web frameworks like Django and Flask allow for rapid development.) Tj 0 -15 Td (Python's community is one of the largest and most active in the world.) Tj 0 -15 Td (Package management is handled via pip and the PyPI repository.) Tj 0 -15 Td (It is widely used in automation, scripting, and cloud infrastructure.) Tj 0 -15 Td (Python is the dominant language in Data Science and AI.) Tj 0 -15 Td (Libraries like NumPy and Pandas are essential for data analysis.) Tj 0 -15 Td (Scikit-learn, TensorFlow, and PyTorch power machine learning.) Tj 0 -15 Td (Web frameworks like Django and Flask allow for rapid development.) Tj 0 -15 Td (Python's community is one of the largest and most active in the world.) Tj 0 -15 Td (Package management is handled via pip and the PyPI repository.) Tj 0 -15 Td (It is widely used in automation, scripting, and cloud infrastructure.) Tj 0 -15 Td (Python is the dominant language in Data Science and AI.) Tj 0 -15 Td (Libraries like NumPy and Pandas are essential for data analysis.) Tj 0 -15 Td (Scikit-learn, TensorFlow, and PyTorch power machine learning.) Tj 0 -15 Td (Web frameworks like Django and Flask allow for rapid development.) Tj 0 -15 Td (Python's community is one of the largest and most active in the world.) Tj 0 -15 Td (Package management is handled via pip and the PyPI repository.) Tj 0 -15 Td (It is widely used in automation, scripting, and cloud infrastructure.) Tj 0 -15 Td (Python is the dominant language in Data Science and AI.) Tj 0 -15 Td (Libraries like NumPy and Pandas are essential for data analysis.) Tj 0 -15 Td (Scikit-learn, TensorFlow, and PyTorch power machine learning.) Tj 0 -15 Td (Web frameworks like Django and Flask allow for rapid development.) Tj 0 -15 Td (Python's community is one of the largest and most active in the world.) Tj 0 -15 Td (Package management is handled via pip and the PyPI repository.) Tj 0 -15 Td (It is widely used in automation, scripting, and cloud infrastructure.) Tj 0 -15 Td (Python is the dominant language in Data Science and AI.) Tj 0 -15 Td (Libraries like NumPy and Pandas are essential for data analysis.) Tj 0 -15 Td (Scikit-learn, TensorFlow, and PyTorch power machine learning.) Tj 0 -15 Td (Web frameworks like Django and Flask allow for rapid development.) Tj 0 -15 Td (Python's community is one of the largest and most active in the world.) Tj 0 -15 Td (Package management is handled via pip and the PyPI repository.) Tj 0 -15 Td (It is widely used in automation, scripting, and cloud infrastructure.) Tj 0 -15 Td ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f
+0000000009 00000 n
+0000000058 00000 n
+0000000121 00000 n
+0000000296 00000 n
+0000002947 00000 n
+0000003122 00000 n
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6004
+%%EOF
